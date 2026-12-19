@@ -1,62 +1,45 @@
-# Avaliação Formadora 3 - Consumo de API com Ionic
+# FakeAPI Mobile — Consumo de API com Ionic
 
-Este repositório contém o código-fonte da **Avaliação Formadora 3**, desenvolvida para a disciplina de Desenvolvimento de Aplicativos Mobile da **UNISUAM**. O projeto consiste em uma aplicação móvel construída com o framework **Ionic** que consome dados de uma API externa para exibição de produtos de um e-commerce fictício.
+Aplicativo mobile desenvolvido na disciplina de Desenvolvimento de Aplicativos Mobile da **UNISUAM** (Avaliação Formadora 3), construído com **Ionic**, **Angular** e **TypeScript**. O app consome a [Fake Store API](https://fakestoreapi.com) para exibir produtos de um e-commerce fictício.
 
-## 🚀 Sobre o Projeto
+## Funcionalidades
 
-A aplicação foi desenvolvida com o objetivo de demonstrar habilidades em integração de sistemas, consumo de APIs RESTful e manipulação de componentes de interface móvel. A estrutura utiliza o template de abas (`Tabs`) para organizar as funcionalidades solicitadas na atividade integradora.
+O app é organizado em abas (template `Tabs` do Ionic):
 
-### Funcionalidades Principais:
+- **Tab 1 — Identificação:** dados acadêmicos do desenvolvedor;
+- **Tab 2 — Produto:** exibição detalhada de um produto por vez, com navegação sequencial (anterior/próximo) pela lista vinda da API;
+- **Tab 3 — Listagem:** todos os produtos disponíveis na API, com opção de exibir/ocultar a lista;
+- **Consumo de API REST:** requisições HTTPS à Fake Store API, com manipulação dos dados em JSON.
 
-- **Identificação do Aluno (Tab 1):** Exibição dos dados acadêmicos do desenvolvedor.
-- **Visualização de Produtos (Tab 2):** Exibição detalhada de produtos individuais, permitindo a navegação sequencial (próximo/anterior) através de uma lista dinâmica.
-- **Listagem Geral (Tab 3):** Apresentação de todos os produtos disponíveis na API, com funcionalidade de suprimir/exibir a lista.
-- **Consumo de API:** Integração com a [Fake Store API](https://fakestoreapi.com/) para obtenção de dados reais em formato JSON via protocolo seguro **HTTPS**.
+## Tecnologias
 
-## 🛠️ Tecnologias Utilizadas
+- [Ionic Framework](https://ionicframework.com) (v7/v8)
+- [Angular](https://angular.io)
+- [TypeScript](https://www.typescriptlang.org)
+- [Fake Store API](https://fakestoreapi.com) — backend simulado
 
-O projeto foi construído utilizando as seguintes tecnologias:
+## Como executar
 
-- [Ionic Framework](https://ionicframework.com/) (v7/v8)
-- [Angular](https://angular.io/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Fake Store API](https://fakestoreapi.com/) para o backend simulado
+Pré-requisitos: [Node.js](https://nodejs.org) e [Ionic CLI](https://ionicframework.com/docs/cli) instalados.
 
-## 📋 Pré-requisitos
+```bash
+# Clone o repositório
+git clone https://github.com/heyitsgabriel/FakeAPI-MOBILE-AV3.git
 
-Antes de começar, você precisará ter instalado em sua máquina:
-- [Node.js](https://nodejs.org/)
-- [Ionic CLI](https://ionicframework.com/docs/intro/cli)
+# Acesse a pasta do projeto
+cd FakeAPI-MOBILE-AV3
 
-## 🔧 Instalação e Execução
+# Instale as dependências
+npm install
 
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
-   ```
+# Execute no navegador
+ionic serve
+```
 
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd seu-repositorio
-   ```
+## Desenvolvedor
 
-3. **Instale as dependências:**
-   ```bash
-   npm install
-   ```
-
-4. **Execute a aplicação no navegador:**
-   ```bash
-   ionic serve
-   ```
----
-
-## 👨‍💻 Desenvolvedor
-
-**Gabriel da Silva Rocha**  
-Curso: Superior em Tecnologia de Análise e Desenvolvimento de Sistema  
-Unidade: BS (Bonsucesso)  
-Turma: ADS0301M  
+**Gabriel da Silva Rocha** — Análise e Desenvolvimento de Sistemas, UNISUAM (unidade Bonsucesso), turma ADS0301M.
 
 ---
-*Este projeto foi realizado para fins acadêmicos na UNISUAM.*
+
+*Projeto realizado para fins acadêmicos na UNISUAM.*
